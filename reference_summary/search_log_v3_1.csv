@@ -1,0 +1,9 @@
+﻿database,search_term,query_level_hits,source_html_count,original_search_date,revalidation_search_date,eligibility_cutoff,notes
+ChiCTR,gene therapy,12,12,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,gene editing,1,1,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,base editing,0,0,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,AAV,14,14,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,CRISPR,17,17,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,基因治疗,21,21,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,基因编辑,4,4,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.
+ChiCTR,碱基编辑,0,0,2026-08-11,2026-11-18,2026-07-31,Query-level appearances. Date eligibility evaluated at screening.

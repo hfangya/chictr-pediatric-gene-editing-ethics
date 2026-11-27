@@ -1,0 +1,10 @@
+﻿group,scenario,lower_numerator,upper_numerator,denominator,lower_percent,upper_percent,note
+Total,Clearly reported present / Pending treated as not clearly present,7,7,13,53.84615384615385,53.84615384615385,The same numerator applies to both definitions.
+Total,Pending treated as present,10,10,13,76.92307692307692,76.92307692307692,Hypothetical upper scenario for pending records.
+Total,Possible range,7,10,13,53.84615384615385,76.92307692307692,Bounds vary pending status only. Neither bound identifies actual oversight.
+Earlier registration period,Clearly reported present / Pending treated as not clearly present,5,5,6,83.33333333333333,83.33333333333333,The same numerator applies to both definitions.
+Earlier registration period,Pending treated as present,5,5,6,83.33333333333333,83.33333333333333,Hypothetical upper scenario for pending records.
+Earlier registration period,Possible range,5,5,6,83.33333333333333,83.33333333333333,Bounds vary pending status only. Neither bound identifies actual oversight.
+Later registration period,Clearly reported present / Pending treated as not clearly present,2,2,7,28.571428571428573,28.571428571428573,The same numerator applies to both definitions.
+Later registration period,Pending treated as present,5,5,7,71.42857142857143,71.42857142857143,Hypothetical upper scenario for pending records.
+Later registration period,Possible range,2,5,7,28.571428571428573,71.42857142857143,Bounds vary pending status only. Neither bound identifies actual oversight.

@@ -1,0 +1,14 @@
+﻿stage,count
+Query-level search hits,69
+Duplicate/overlapping appearances across search queries removed,24
+Unique registry records independently assessed,45
+Initial agreements,42
+Initial disagreements,3
+Excluded records,32
+Included in strict direct-in-vivo analysis,13
+E1 Duplicate registry record,1
+E2 Outside the registration-date window,4
+"E3 Observational, diagnostic, basic-science, or otherwise non-interventional study",22
+E4 Gene therapy/editing was not the intervention itself,1
+"E5 Ex vivo genetically modified cell therapy, including CAR-T/TCR-T",2
+E6 Gene-edited organ or tissue xenotransplantation outside the strict definition,2

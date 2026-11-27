@@ -1,0 +1,12 @@
+﻿Characteristic,Category/statistic,Total,Earlier registration period,Later registration period
+Registry-reported study phase,Phase I,1/13 (7.7%),0/6 (0.0%),1/7 (14.3%)
+Registry-reported study phase,Exploratory study / pilot,7/13 (53.8%),6/6 (100.0%),1/7 (14.3%)
+Registry-reported study phase,Other,5/13 (38.5%),0/6 (0.0%),5/7 (71.4%)
+Registration status,Prospective,12/13 (92.3%),5/6 (83.3%),7/7 (100.0%)
+Registration status,Retrospective,1/13 (7.7%),1/6 (16.7%),0/7 (0.0%)
+Funding category,industry,4/13 (30.8%),1/6 (16.7%),3/7 (42.9%)
+Funding category,government/public,2/13 (15.4%),1/6 (16.7%),1/7 (14.3%)
+Funding category,academic/institutional,5/13 (38.5%),3/6 (50.0%),2/7 (28.6%)
+Funding category,self-funded,2/13 (15.4%),1/6 (16.7%),1/7 (14.3%)
+Approval-to-registration interval,"Median (IQR), days",35 (14–68),67 (28.5–68.75),17 (11.5–47)
+Approval-to-registration interval,"Range, days",-8 to 325,-8 to 325,6 to 93

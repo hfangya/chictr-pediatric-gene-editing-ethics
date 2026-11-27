@@ -1,0 +1,6 @@
+/data/
+/clean_run*/
+/notebook_run*/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
